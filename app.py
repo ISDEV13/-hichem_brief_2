@@ -26,20 +26,6 @@ model_sum = BartForConditionalGeneration.from_pretrained("facebook/bart-large-cn
 model_sum.to(device)
 
 
-
-# @st.cache_resource
-# def load_modelCap():
-#     return pipeline(
-#     "image-text-to-text",
-#     model=model,
-#     tokenizer=tokenizer,
-#     feature_extractor=processor
-# )
-
-# modelCap = load_modelCap()
-
-
-
 uploaded_file = st.file_uploader(
     "Choisissez une image",
     type=["jpg", "jpeg", "png"]
